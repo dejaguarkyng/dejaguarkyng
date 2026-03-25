@@ -38,32 +38,35 @@
 
 <div align="center">
 
-## About Me
+## About Me (Updated)
 
 </div>
 
-> *"The jaguar doesn't roar to announce itself. It moves in silence — and the jungle knows."*
+> *"The jaguar doesn't roar to announce itself. It moves in silence — and the jungle always knows."*
 
 ```js
 const dejaguarkyng = {
-    role:       "Fullstack Developer | Backend-Focused",
-    chain:      "Blockchain Engineer",
-    title:      "Co-Founder @ Xentrius",
+    role:       "Fullstack & Systems Builder | Backend-Focused",
+    chain:      "Blockchain & Web3 Engineer",
+    founder:    "Jungle Grid & MarcediVault",
     building:   "EduFreed — school management for Africa",
-    spirit:     "The Jaguar — apex. solitary. precise.",
-    status:     "Unapologetic",
+    vision:     "AI & Web3 infrastructure that scales beyond limits",
+    spirit:     "The Jaguar — precise, calculated, unapologetic",
+    status:     "Still building. Still defying.",
     origin:     "From nothing",
     direction:  "Forward. Always forward.",
-    fuel:       "Every doubt they ever had"
+    fuel:       "Every challenge they said I couldn't"
 };
 ```
 
-I don't code for applause. I code because silence was never an option.
-Every commit is a scar healed. Every repo is a refusal to quit.
+I don't build for applause. I build because silence was never an option.
+Every commit is a scar healed. Every system is a refusal to quit.
 
-They said *"you're not enough."* — So I became too much.
+Where others see tasks, I see leverage.
+Where others see barriers, I see systems.
+Where others see limits, I see opportunity.
 
-Like the jaguar — I don't chase. I position. I calculate. I strike once.
+Like the jaguar — I don't chase. I position. I calculate. I strike once, with precision.
 
 <br>
 
@@ -75,7 +78,7 @@ Like the jaguar — I don't chase. I position. I calculate. I strike once.
 
 <div align="center">
 
-## What I Do
+## What I Do Now
 
 </div>
 
@@ -84,27 +87,27 @@ Like the jaguar — I don't chase. I position. I calculate. I strike once.
 <td width="50%" align="center">
 
 ### Backend & APIs
-Systems that don't go down — because the people depending on them can't afford that. REST, GraphQL, microservices, real-time.
+Systems that don't go down. REST, GraphQL, microservices, real-time pipelines.
 
 </td>
 <td width="50%" align="center">
 
-### Blockchain
-On-chain, I build what banks won't. Smart contracts, DeFi protocols, Web3 infrastructure.
+### Blockchain & Web3
+Custodial wallets, smart contracts, ZSP encryption, DeFi and NFT infra.
 
 </td>
 </tr>
 <tr>
 <td width="50%" align="center">
 
-### Frontend
-Clean, functional interfaces. Not art for art's sake — tools that people actually need to use.
+### Frontend & Interfaces
+Clean, functional, human-first tools. React, Next.js, Tailwind.
 
 </td>
 <td width="50%" align="center">
 
-### SaaS Architecture
-Zero-maintenance, fully-managed systems for non-technical users. Scalable. Reliable. Invisible infrastructure.
+### SaaS & Infrastructure
+Zero-maintenance, fully-managed platforms. Scalable, secure, invisible infra.
 
 </td>
 </tr>
@@ -130,25 +133,41 @@ Zero-maintenance, fully-managed systems for non-technical users. Scalable. Relia
 
 <div align="center">
 
-### EduFreed
+### Jungle Grid
 
-*Because African schools deserve better.*
+*AI orchestration beyond GPU chaos.*
 
 </div>
 
-> A fully-managed school management system built for African schools.
-> No hosting. No servers. No IT teams. Just log in and run.
+AI compute orchestration that abstracts GPU complexity and automates model selection. Multi-agent workflows and pipelines, optimized for builders and researchers.
 
-Schools across Africa shouldn't need a tech department to function in the modern world. **EduFreed** strips away every barrier between a school and its operations.
+</td>
+<td width="50%" valign="top">
 
-**Core Modules:**
-- Student & Staff Management
-- Results & Attendance Tracking
-- Fees & Payment Processing
-- Communication & Notifications
-- Zero-Maintenance SaaS
+<div align="center">
 
-*Built for schools that were told technology wasn't for them. We disagreed.*
+### MarcediVault + ZSP
+
+*Custodial wallet security architecture.*
+
+</div>
+
+Web3 custodial wallet with AES/PIN key management, trusted devices, dual OTP recovery, and end-to-end cryptographic security.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<div align="center">
+
+### EduFreed
+
+*School infrastructure for Africa.*
+
+</div>
+
+SaaS school management platform for African schools. Fully-managed, zero-IT barrier, scalable modules for students, staff, payments, and communication.
 
 </td>
 <td width="50%" valign="top">
@@ -157,21 +176,11 @@ Schools across Africa shouldn't need a tech department to function in the modern
 
 ### Xentrius
 
-*Co-founder. Not a title — a war I chose.*
+*Parent company. Core builder engine.*
 
 </div>
 
-> Building infrastructure where others saw nothing worth building for.
-
-The parent company behind EduFreed and future products targeting underserved markets with enterprise-grade technology.
-
-**Focus Areas:**
-- EdTech for Africa
-- Blockchain Infrastructure
-- SaaS Products for Emerging Markets
-- Developer Tooling
-
-*We don't wait for permission to build what people need.*
+Parent company of EduFreed, Jungle Grid, and MarcediVault. Focused on underserved markets with enterprise-grade infrastructure and developer-first tooling.
 
 </td>
 </tr>
@@ -189,43 +198,24 @@ The parent company behind EduFreed and future products targeting underserved mar
 
 ## Tech Stack & Arsenal
 
-*The weapons don't make the jaguar. But they help.*
+*Tools chosen for leverage, speed, and resilience.*
 
 <br>
 
-#### Languages
-![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=3178C6)
-![Solidity](https://img.shields.io/badge/Solidity-0d1117?style=for-the-badge&logo=solidity&logoColor=363636)
-
-#### Backend
-![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=for-the-badge&logo=node.js&logoColor=339933)
-![Express](https://img.shields.io/badge/Express-0d1117?style=for-the-badge&logo=express&logoColor=ffffff)
-![NestJS](https://img.shields.io/badge/NestJS-0d1117?style=for-the-badge&logo=nestjs&logoColor=E0234E)
-![GraphQL](https://img.shields.io/badge/GraphQL-0d1117?style=for-the-badge&logo=graphql&logoColor=E10098)
-
-#### Frontend
-![React](https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-0d1117?style=for-the-badge&logo=next.js&logoColor=ffffff)
-![TailwindCSS](https://img.shields.io/badge/Tailwind-0d1117?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
-
-#### Blockchain
-![Ethereum](https://img.shields.io/badge/Ethereum-0d1117?style=for-the-badge&logo=ethereum&logoColor=3C3C3D)
-![Web3.js](https://img.shields.io/badge/Web3.js-0d1117?style=for-the-badge&logo=web3.js&logoColor=F16822)
-![Hardhat](https://img.shields.io/badge/Hardhat-0d1117?style=for-the-badge&logo=hardhat&logoColor=FFF100)
+#### Languages & Frameworks
+JavaScript, TypeScript, Go, Python, Node.js, NestJS, Express, React, Next.js, Tailwind, Solidity
 
 #### Databases
-![MongoDB](https://img.shields.io/badge/MongoDB-0d1117?style=for-the-badge&logo=mongodb&logoColor=47A248)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=4169E1)
-![Redis](https://img.shields.io/badge/Redis-0d1117?style=for-the-badge&logo=redis&logoColor=DC382D)
+MongoDB, PostgreSQL, Redis
 
-#### DevOps & Tools
-![Docker](https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=2496ED)
-![AWS](https://img.shields.io/badge/AWS-0d1117?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900)
-![Linux](https://img.shields.io/badge/Linux-0d1117?style=for-the-badge&logo=linux&logoColor=FCC624)
-![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0d1117?style=for-the-badge&logo=githubactions&logoColor=2088FF)
-![Nginx](https://img.shields.io/badge/Nginx-0d1117?style=for-the-badge&logo=nginx&logoColor=009639)
+#### AI & Agents
+LangChain, AutoGen, inference pipelines, agent orchestration
+
+#### Blockchain / Web3
+Ethereum, Web3.js, Hardhat, smart contracts
+
+#### DevOps / Infrastructure
+Docker, Kubernetes, AWS, Linux, Nginx, GitHub Actions
 
 </div>
 
@@ -244,6 +234,13 @@ The parent company behind EduFreed and future products targeting underserved mar
 *Numbers don't lie. Neither does the work.*
 
 <br>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=dejaguarkyng&show_icons=true&theme=transparent&title_color=E8A317&icon_color=E8A317&text_color=d1d5db&border_color=2a2a2a&rank_icon=github" />
+<img height="165" src="https://streak-stats.demolab.com?user=dejaguarkyng&theme=transparent&ring=E8A317&fire=E8A317&currStreakLabel=E8A317&sideLabels=d1d5db&dates=9ca3af&border=2a2a2a" />
+
+<br><br>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dejaguarkyng&layout=compact&theme=transparent&title_color=E8A317&text_color=d1d5db&border_color=2a2a2a" />
 
 
 
