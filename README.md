@@ -1,229 +1,231 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=0,2,2,5,30&height=260&section=header&text=dejaguarkyng&fontSize=68&fontColor=5BFF4A&animation=twinkling&fontAlignY=34&desc=Distributed%20Systems%20Engineer%20%E2%80%A2%20Cloud%20Engineer%20%E2%80%A2%20Founder&descSize=17&descColor=9CAFA0&descAlignY=55" alt="dejaguarkyng header" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:020604,100:12351D&height=190&section=header&text=DEJAGUARKYNG&fontSize=52&fontColor=5BFF4A&fontAlignY=40&desc=DISTRIBUTED%20SYSTEMS%20%2F%20CLOUD%20%2F%20SYSTEMS%20ENGINEERING&descSize=13&descColor=B5C9B9&descAlignY=67" alt="DEJAGUARKYNG — Distributed systems, cloud, systems engineering" />
 
-<br>
+# Benedict Blessing Gbogr
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1200&color=5BFF4A&center=true&vCenter=true&repeat=true&width=780&lines=Distributed+Systems+%7C+Cloud+Infrastructure;Founder+of+Naught+Labs+and+Xentrius;Exploring+Erlang%2FOTP+and+the+BEAM;Start+from+zero.+Question+what+comes+next." alt="typing intro" />
+**Distributed Systems Engineer · Cloud Engineer · Founder**
 
-<br><br>
+Ghana &nbsp; / &nbsp; **Building strange, foundational things.**
 
-[![X](https://img.shields.io/badge/-@bbgbogr-5BFF4A?style=for-the-badge&logo=x&logoColor=020604)](https://x.com/bbgbogr)
-[![Email](https://img.shields.io/badge/-Email-5BFF4A?style=for-the-badge&logo=gmail&logoColor=020604)](mailto:deinvinciblekyng.1@gmail.com)
-[![Naught Labs](https://img.shields.io/badge/-Naught%20Labs-5BFF4A?style=for-the-badge&logoColor=020604)](https://naughtlabs.space)
-[![Xentrius](https://img.shields.io/badge/-Xentrius-5BFF4A?style=for-the-badge&logoColor=020604)](https://xentrius.space)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Jaguar_Builds-111C15?style=flat-square&logo=firefoxbrowser&logoColor=5BFF4A)](https://jaguarbuilds.dev/)
+[![X](https://img.shields.io/badge/X-%40bbgbogr-111C15?style=flat-square&logo=x&logoColor=5BFF4A)](https://x.com/bbgbogr)
+[![Email](https://img.shields.io/badge/Email-Contact-111C15?style=flat-square&logo=gmail&logoColor=5BFF4A)](mailto:deinvinciblekyng.1@gmail.com)
+[![Naught Labs](https://img.shields.io/badge/Naught_Labs-Visit-111C15?style=flat-square&logoColor=5BFF4A)](https://naughtlabs.space)
+[![Xentrius](https://img.shields.io/badge/Xentrius-Visit-111C15?style=flat-square&logoColor=5BFF4A)](https://xentrius.space)
+![Profile views](https://komarev.com/ghpvc/?username=dejaguarkyng&color=269A45&style=flat-square&label=VISITORS)
 
-<img src="https://komarev.com/ghpvc/?username=dejaguarkyng&color=5BFF4A&style=flat-square&label=TERRITORY+MARKED" alt="profile views" />
+<sub><a href="#01--identity">IDENTITY</a> &nbsp; / &nbsp; <a href="#02--engineering-arsenal">ARSENAL</a> &nbsp; / &nbsp; <a href="#03--current-undertakings">UNDERTAKINGS</a> &nbsp; / &nbsp; <a href="#04--research--writing">RESEARCH</a> &nbsp; / &nbsp; <a href="#05--selected-work">ARCHIVE</a> &nbsp; / &nbsp; <a href="#06--github-activity">ACTIVITY</a></sub>
 
 </div>
 
-<br>
+---
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="">
+## 01 / Identity
 
-## About
+I am a self-taught engineer, researcher and founder from Ghana. Under [Jaguar Builds](https://jaguarbuilds.dev/), I explore foundational problems across software, computation, infrastructure, hardware and trust. My work spans algorithm engineering, distributed systems, high-performance computing, AI infrastructure and product engineering.
 
-I'm **Gbogr Benedict Blessing**, a self-taught software engineer and founder from Ghana, working at the intersection of distributed systems, cloud infrastructure, and systems engineering.
+I am interested in creating new primitives and systems rather than accepting existing constraints as permanent. How machines communicate, how computation moves, how systems survive failure, and what becomes possible when we rethink the foundations.
 
-My interests lie beneath the application layer: how computation is distributed, how systems communicate, how they recover from failure, and how we can rethink the constraints that shape modern technology.
+**Same curious kid. Bigger questions.**
 
-I'm building [**Naught Labs**](https://naughtlabs.space), an undertaking driven by a simple philosophy: break limits, challenge assumptions, and redefine what we have come to accept. Its first area of exploration is computation, but its ambition extends beyond it.
+```text
+$ whoami
+  dejaguarkyng
 
-I also lead [**Xentrius**](https://xentrius.space), an engineering company building software and infrastructure around real business and technical challenges.
+$ focus
+  distributed systems       compute orchestration
+  cloud infrastructure      systems programming
+  concurrency               fault tolerance
+  performance engineering   secure architecture
 
-```ts
-const dejaguarkyng = {
-  name: "Gbogr Benedict Blessing",
-  origin: "Ghana",
-  roles: ["Distributed Systems Engineer", "Cloud Engineer", "Founder"],
-  interests: [
-    "distributed computing",
-    "fault-tolerant systems",
-    "compute orchestration",
-    "systems programming",
-    "secure infrastructure",
-    "concurrency and parallelism",
-  ],
-  currentlyExploring: ["Erlang", "OTP", "BEAM"],
-  philosophy: "Start from zero. Question what comes next.",
-};
+$ current_mission
+  Break limits. Challenge assumptions. Redefine everything.
 ```
 
 > The jaguar doesn't explain itself to the jungle.
 
-## Current Undertakings
+---
 
-<table>
-<tr>
-<td width="50%" valign="top">
+## 02 / Engineering arsenal
 
-### <a href="https://naughtlabs.space">Naught Labs</a>
-**Founder** · Research & Engineering
-
-An undertaking to challenge technological assumptions and break accepted limits. Our first initiative explores a different relationship between devices and computational resources.
-
-*Currently in research, development, and prototype validation.*
-
-</td>
-<td width="50%" valign="top">
-
-### <a href="https://xentrius.space">Xentrius Ltd</a>
-**CEO** · Engineering & Product Development
-
-An engineering partner building custom software, distributed systems, intelligent applications, automation, and digital infrastructure for businesses.
-
-*Focused on solving real problems through engineering.*
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### Jungle Grid
-**Founder & Lead Architect**
-
-An AI workload execution platform designed to help developers run inference, training, fine-tuning, and batch workloads without directly managing GPU infrastructure.
-
-*Currently in maintenance mode, with a future architectural rebuild under consideration.*
-
-</td>
-<td width="50%" valign="top">
-
-### <a href="https://joincampusforge.tech/">CampusForge</a>
-**Community Building**
-
-A developer community bringing students and builders together to learn, collaborate, and work on meaningful engineering challenges.
-
-*Investing in the next generation of builders.*
-
-</td>
-</tr>
-</table>
-
-<br>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="">
-
-## Engineering Interests
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### Distributed Systems
-Service coordination, workload scheduling, message passing, concurrency, state management, fault isolation, and recovery.
-
-</td>
-<td width="50%" valign="top">
-
-### Computing & Systems Programming
-Compute acceleration, native integrations, interoperability, performance profiling, and the boundary between software and hardware.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### Cloud & Infrastructure
-Workload orchestration, Linux, networking, containerization, deployment, observability, and reliable backend services.
-
-</td>
-<td width="50%" valign="top">
-
-### Security & Product Engineering
-Authentication, authorization, cryptographic workflows, auditability, developer tooling, and end-to-end product architecture.
-
-</td>
-</tr>
-</table>
-
-## Selected Previous Work
-
-| Project | Area | Description |
-| --- | --- | --- |
-| **MarcediVault** | Web3 Infrastructure | Custodial wallet architecture, encrypted key storage, SDKs, and transaction approval flows. |
-| **Tokenated** | Web3 & Marketplaces | Multi-chain NFT marketplace, escrow-backed transactions, royalties, and creator collaboration. |
-| **VeriSync** | Digital Trust | Certificate issuance, management, and authenticity verification. |
-| **EduFreed** | Education | Student access, academic workflows, and digital records. |
-| **Counter** | Product Design | A negotiation assistant for financial and commercial conversations. |
-| **Kickly** | Gaming & Community | Tournament management, rankings, organizer tools, and community features. |
-| **ZeroSight Protocol** | Security Engineering | Authentication and secret-management workflows using PIN-based encryption, trusted sessions, and recovery. |
-
-<br>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="">
-
-## Languages & Tools
+### Programming languages
 
 <div align="center">
 
-**Systems & Application Development**
+<img src="https://img.shields.io/badge/Rust-111C15?style=for-the-badge&logo=rust&logoColor=5BFF4A" alt="Rust" />
+<img src="https://img.shields.io/badge/C-111C15?style=for-the-badge&logo=c&logoColor=5BFF4A" alt="C" />
+<img src="https://img.shields.io/badge/C%2B%2B-111C15?style=for-the-badge&logo=cplusplus&logoColor=5BFF4A" alt="C++" />
+<img src="https://img.shields.io/badge/Go-111C15?style=for-the-badge&logo=go&logoColor=5BFF4A" alt="Go" />
+<img src="https://img.shields.io/badge/Python-111C15?style=for-the-badge&logo=python&logoColor=5BFF4A" alt="Python" />
+<img src="https://img.shields.io/badge/TypeScript-111C15?style=for-the-badge&logo=typescript&logoColor=5BFF4A" alt="TypeScript" />
+<img src="https://img.shields.io/badge/JavaScript-111C15?style=for-the-badge&logo=javascript&logoColor=5BFF4A" alt="JavaScript" />
 
-![Rust](https://img.shields.io/badge/Rust-020604?style=for-the-badge&logo=rust&logoColor=5BFF4A)
-![C++](https://img.shields.io/badge/C%2B%2B-020604?style=for-the-badge&logo=cplusplus&logoColor=5BFF4A)
-![TypeScript](https://img.shields.io/badge/TypeScript-020604?style=for-the-badge&logo=typescript&logoColor=5BFF4A)
-![JavaScript](https://img.shields.io/badge/JavaScript-020604?style=for-the-badge&logo=javascript&logoColor=5BFF4A)
+<br/>
 
-**Currently Exploring**
+**Currently exploring Erlang / OTP**
 
-![Erlang](https://img.shields.io/badge/Erlang-020604?style=for-the-badge&logo=erlang&logoColor=5BFF4A)
-![OTP](https://img.shields.io/badge/OTP-020604?style=for-the-badge&logoColor=5BFF4A)
-![BEAM](https://img.shields.io/badge/BEAM-020604?style=for-the-badge&logoColor=5BFF4A)
-
-**Infrastructure & Data**
-
-![Linux](https://img.shields.io/badge/Linux-020604?style=for-the-badge&logo=linux&logoColor=5BFF4A)
-![Docker](https://img.shields.io/badge/Docker-020604?style=for-the-badge&logo=docker&logoColor=5BFF4A)
-![Nginx](https://img.shields.io/badge/Nginx-020604?style=for-the-badge&logo=nginx&logoColor=5BFF4A)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-020604?style=for-the-badge&logo=postgresql&logoColor=5BFF4A)
-![MongoDB](https://img.shields.io/badge/MongoDB-020604?style=for-the-badge&logo=mongodb&logoColor=5BFF4A)
-
-**Backend & Product Development**
-
-![Node.js](https://img.shields.io/badge/Node.js-020604?style=for-the-badge&logo=nodedotjs&logoColor=5BFF4A)
-![AdonisJS](https://img.shields.io/badge/AdonisJS-020604?style=for-the-badge&logo=adonisjs&logoColor=5BFF4A)
-![Next.js](https://img.shields.io/badge/Next.js-020604?style=for-the-badge&logo=nextdotjs&logoColor=5BFF4A)
-![React](https://img.shields.io/badge/React-020604?style=for-the-badge&logo=react&logoColor=5BFF4A)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-020604?style=for-the-badge&logo=tailwindcss&logoColor=5BFF4A)
+<img src="https://img.shields.io/badge/Erlang-111C15?style=for-the-badge&logo=erlang&logoColor=5BFF4A" alt="Erlang" />
+<img src="https://img.shields.io/badge/OTP-111C15?style=for-the-badge&logoColor=5BFF4A" alt="OTP" />
+<img src="https://img.shields.io/badge/BEAM-111C15?style=for-the-badge&logoColor=5BFF4A" alt="BEAM virtual machine" />
 
 </div>
 
-## Operating Principles
+| Engineering domain | Focus |
+| :--- | :--- |
+| **Systems & native computing** | Rust, C, C++, native interoperability, performance profiling |
+| **Distributed infrastructure** | Go, workload scheduling, networking, service coordination |
+| **Concurrency research** | Erlang, OTP, supervision trees, message passing, fault isolation |
+| **Scripting & experimentation** | Python, automation, prototyping |
+| **Application engineering** | TypeScript, JavaScript, APIs, SDKs, product architecture |
+| **Data & web** | SQL, HTML, CSS, database design, web interfaces |
 
-- Challenge the assumptions before optimizing the system.
-- Design for failure, not just the happy path.
+### Infrastructure & runtime
+
+Linux, containerized workloads, API-first execution, distributed job lifecycles and deployment.
+
+<div align="left">
+
+![Linux](https://img.shields.io/badge/Linux-111C15?style=flat-square&logo=linux&logoColor=5BFF4A)
+![Docker](https://img.shields.io/badge/Docker-111C15?style=flat-square&logo=docker&logoColor=5BFF4A)
+![Nginx](https://img.shields.io/badge/Nginx-111C15?style=flat-square&logo=nginx&logoColor=5BFF4A)
+![Node.js](https://img.shields.io/badge/Node.js-111C15?style=flat-square&logo=nodedotjs&logoColor=5BFF4A)
+![PM2](https://img.shields.io/badge/PM2-111C15?style=flat-square&logo=pm2&logoColor=5BFF4A)
+![Git](https://img.shields.io/badge/Git-111C15?style=flat-square&logo=git&logoColor=5BFF4A)
+
+</div>
+
+### Data & application tools
+
+<div align="left">
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111C15?style=flat-square&logo=postgresql&logoColor=5BFF4A)
+![MongoDB](https://img.shields.io/badge/MongoDB-111C15?style=flat-square&logo=mongodb&logoColor=5BFF4A)
+![AdonisJS](https://img.shields.io/badge/AdonisJS-111C15?style=flat-square&logo=adonisjs&logoColor=5BFF4A)
+![React](https://img.shields.io/badge/React-111C15?style=flat-square&logo=react&logoColor=5BFF4A)
+![Next.js](https://img.shields.io/badge/Next.js-111C15?style=flat-square&logo=nextdotjs&logoColor=5BFF4A)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-111C15?style=flat-square&logo=tailwindcss&logoColor=5BFF4A)
+![HTML5](https://img.shields.io/badge/HTML5-111C15?style=flat-square&logo=html5&logoColor=5BFF4A)
+![CSS](https://img.shields.io/badge/CSS-111C15?style=flat-square&logo=css&logoColor=5BFF4A)
+![SQL](https://img.shields.io/badge/SQL-111C15?style=flat-square&logo=postgresql&logoColor=5BFF4A)
+
+</div>
+
+---
+
+## 03 / Current undertakings
+
+### [Naught Labs](https://naughtlabs.space)
+
+**Founder · Research & Engineering**
+
+Naught Labs exists to break limits, challenge assumptions, and redefine what we have come to accept. Our first undertaking explores a world in which computation is no longer constrained by the hardware a person owns. Computation is where we begin, not where we end.
+
+`RESEARCH` &nbsp; `SYSTEMS ENGINEERING` &nbsp; `PROTOTYPE VALIDATION`
+
+---
+
+### [Xentrius Ltd](https://xentrius.space)
+
+**CEO · Engineering & Product Development**
+
+An engineering partner building software, intelligent products, distributed systems, and digital infrastructure. We work on problems that demand more than conventional application development.
+
+`PRODUCT ENGINEERING` &nbsp; `DISTRIBUTED SYSTEMS` &nbsp; `INTELLIGENCE`
+
+---
+
+### [Jungle Grid](https://junglegrid.dev/)
+
+**Founder · Lead Architect**
+
+An AI workload execution layer for applications and agents. It abstracts GPU and provider infrastructure behind a common API and MCP interface, handling workload routing, execution, retries, logs, artifacts and job lifecycle tracking. Currently in maintenance mode.
+
+`CLOUD INFRASTRUCTURE` &nbsp; `AI WORKLOADS` &nbsp; `MAINTENANCE`
+
+---
+
+## 04 / Research & writing
+
+<table>
+<tr>
+<td width="65%" valign="top">
+
+### Naught Fusion v0.1
+
+**Workload-Level Fusion of Local and Remote Heterogeneous Compute**
+
+A research exploration of execution across local and external heterogeneous resources, examining placement boundaries, intermediate-state integrity, correctness and feasibility.
+
+`HETEROGENEOUS COMPUTING` · `DISTRIBUTED EXECUTION` · `RESEARCH`
+
+[Explore Jaguar Builds](https://jaguarbuilds.dev/)
+
+</td>
+<td width="35%" valign="top">
+
+### Research notes
+
+My public notes on foundational engineering, systems design and the questions that drive my work.
+
+[Read the notes](https://jaguarbuilds.dev/notes/)
+
+</td>
+</tr>
+</table>
+
+---
+
+## 05 / Selected work
+
+| Project | Domain | What it does |
+| :--- | :--- | :--- |
+| **Isos** | Research & systems | A foundational systems concept featured in my portfolio. |
+| **MarcediVault** | Web3 infrastructure | Custodial wallets, encrypted keys, SDKs, transaction approvals. |
+| **Tokenated** | Web3 marketplace | Multi-chain NFT marketplace, royalties, escrow and creator tools. |
+| **VeriSync** | Digital trust | Certificate issuance, management and authenticity verification. |
+| **EduFreed** | Education | Student access, academic workflows and digital records. |
+| **Counter** | Product design | Negotiation assistance for financial and commercial conversations. |
+| **Kickly** | Gaming | Tournament management, rankings and community features. |
+| **[ZeroSight Protocol](https://github.com/dejaguarkyng/zero-sight-protocol)** | Security | Authentication, secret management, trusted sessions and recovery. |
+| **[Jungle Grid MCP](https://github.com/Jungle-Grid/mcp-server)** | Developer tools | Agent-driven AI workload submission, monitoring and logs. |
+
+<details>
+<summary><b>Engineering principles</b></summary>
+
+- Understand the limit before accepting it.
+- Design for failure, not just success.
 - Complexity must earn its place.
-- Treat security, reliability, and recovery as fundamental design requirements.
+- Make security, reliability and recovery part of the architecture.
+- Choose tools according to the problem, not the trend.
 - Learn relentlessly. Execute deliberately.
-- If a limit exists, understand why before accepting it.
 
-<br>
+</details>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="">
+---
 
-## GitHub Analytics
+## 06 / GitHub activity
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=dejaguarkyng&show_icons=true&theme=transparent&title_color=5BFF4A&icon_color=5BFF4A&text_color=d1d5db&border_color=1f3d28&rank_icon=github" alt="GitHub stats" />
-<img height="165" src="https://streak-stats.demolab.com?user=dejaguarkyng&theme=transparent&ring=5BFF4A&fire=5BFF4A&currStreakLabel=5BFF4A&sideLabels=d1d5db&dates=9ca3af&border=1f3d28" alt="GitHub streak" />
+<img width="75%" src="https://streak-stats.demolab.com?user=dejaguarkyng&hide_border=true&background=020604&ring=5BFF4A&fire=5BFF4A&currStreakLabel=5BFF4A&sideLabels=D1D5DB&currStreakNum=D1D5DB&sideNums=D1D5DB&dates=9CA3AF" alt="GitHub contribution streak" />
 
-<br><br>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dejaguarkyng&layout=compact&theme=transparent&title_color=5BFF4A&text_color=d1d5db&border_color=1f3d28" alt="Top languages" />
+[View repositories](https://github.com/dejaguarkyng?tab=repositories) &nbsp; / &nbsp; [GitHub profile](https://github.com/dejaguarkyng)
 
 </div>
 
-<br>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="">
+---
 
 <div align="center">
 
-### Start from zero. Question what comes next.
+### Building strange, foundational things.
+
+**Start from zero. Question what comes next.**
+
+[Jaguar Builds](https://jaguarbuilds.dev/) · [Naught Labs](https://naughtlabs.space/) · [Xentrius](https://xentrius.space/)
 
 *Per Deum Sto, Pro Familia Surgo.*
 
-Distributed Systems Engineer • Cloud Engineer • Founder
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:12351D,100:020604&height=18&section=footer" alt="" />
 
 </div>
